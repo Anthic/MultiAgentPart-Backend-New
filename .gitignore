@@ -1,3 +1,7 @@
 node_modules/
-.env
 .vercel
+
+# Keys / certificates - never commit
+*.pem
+!.env.example
+config.bat
